@@ -7,6 +7,7 @@ fn main() {
    // let name_str:String = "venu gopal";
 
    // correct declaration and definition
+   // by default if mutable is not used every variable would be immutable (const)
    let name_str:String = "Venu gopal".to_string();
 
    /* "Venu Gopal" is a string literal so its data type would 
